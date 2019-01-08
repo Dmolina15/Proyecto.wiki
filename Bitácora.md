@@ -32,4 +32,8 @@
 03/01/2019 - 04/01/2019 - 05/01/2019
 -Programación del proyecto. Módulo información (Noticias y actividades).
 
+06/01/2019 - 07/01/2019 - 08/01/2019
+-Creación del manual de usuario
+-Corrigiendo detalles del proyecto
+
 
