@@ -29,6 +29,7 @@
 30/12/2018
 -Creación del modelo de datos para la primera iteración.
 
-03/01/2019
--Inicio la parte de programación del proyecto. Módulo información (Noticias y actividades).
+03/01/2019 - 04/01/2019 - 05/01/2019
+-Programación del proyecto. Módulo información (Noticias y actividades).
+
 
