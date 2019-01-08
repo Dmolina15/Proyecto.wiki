@@ -4,6 +4,9 @@
 13/12/2018
 -Creación prototipos. Versión 1
 
+16/12/2018
+-Creación del ERS
+
 17/12/2018
 -Correción de project charter después de reunión con el cliente. Versión 2
 
@@ -15,5 +18,17 @@
 -Correción de los casos de uso del sistema.
 
 20/12/2018
--Corrección del project charter después de la reunión con la profesora. Versión 4
+-Corrección del project charter después de la reunión con la profesora. Versión 4.
+
+23/12/2018
+-Correción de prototipos después de los cambios realizados. Versión 2.
+
+28/12/2018
+-Creación del diseño de la interfaz gráfica del sistema utilizando ASP .net C#
+
+30/12/2018
+-Creación del modelo de datos para la primera iteración.
+
+03/01/2019
+-Inicio la parte de programación del proyecto. Módulo información (Noticias y actividades).
 
