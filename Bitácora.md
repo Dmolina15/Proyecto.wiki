@@ -36,4 +36,9 @@
 -Creación del manual de usuario
 -Corrigiendo detalles del proyecto
 
+09/01/2019
+-ERS segunda iteración
 
+10/01/2019 - 11/01/2019 - 12/01/2019
+-Gestión de asistencia.
+-Información sobre el programa de asistencias.
